@@ -27,7 +27,6 @@ The run ends with a summary: model calls, tokens, cost, time and empty cells. On
 
 **Tests:**
 - `python -m unittest discover -s tests` runs offline tests of the parsing, self-checks and Level 2 calculations (no API calls).
-- `python eval.py` scores Level 1 against the guide's published answer for KESC_0008 (currently 18/18 fields).
 
 ## How it works
 ```
